@@ -236,6 +236,27 @@ To the Teufel/MYNDberry team for open-sourcing the firmware, hardware
 design, and protocol that made a project like this possible in the first
 place.
 
+## Support & Sponsorship
+
+If **myndless** helps you get more out of your MYNDberry speaker or saves you time tinkering with the Actionslink protocol, consider supporting its development and maintenance:
+
+<p>
+  <a href="https://github.com/sponsors/unalut" aria-label="Sponsor @unalut on GitHub Sponsors">
+    <img src="https://img.shields.io/badge/Sponsor%20%40unalut-GitHub%20Sponsors-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor @unalut on GitHub Sponsors" />
+  </a>
+</p>
+
+You can also support the project by starring the repository, reporting bugs, or submitting PRs! Thanks in advance :)
+
+## Developer
+
+| | |
+| :--- | :--- |
+| **Author** | Utku Ünal / **SUMA Berlin** |
+| **Website** | [www.sumaberlin.de](https://www.sumaberlin.de) |
+| **GitHub** | [@unalut](https://github.com/unalut) |
+| **Sponsors** | [github.com/sponsors/unalut](https://github.com/sponsors/unalut) |
+
 ## License
 
-[MIT](LICENSE)
+MIT License © 2026 [Utku Ünal / SUMA Berlin](https://www.sumaberlin.de). See [LICENSE](LICENSE) for details.
