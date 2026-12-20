@@ -238,7 +238,7 @@ place.
 
 ## Support & Sponsorship
 
-If **myndless** helps you get more out of your MYNDberry speaker or saves you time tinkering with the Actionslink protocol, consider supporting its development and maintenance:
+If any of my projects save you time or make your workflow better, consider supporting their development and maintenance as much as you want...
 
 <p>
   <a href="https://github.com/sponsors/unalut" aria-label="Sponsor @unalut on GitHub Sponsors">
